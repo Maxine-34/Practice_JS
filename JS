@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>My First JavaScript</h1>
+
+<script>
+//#2
+const d = new Date();
+let day = d.getDay();
+
+const daysofWeek = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
+const dayName = daysofWeek[day-1];
+
+</script>
+
+
+
+<script>
+//#3
+function myFunction() {
+  var x = document.getElementById("num1").value;
+  var y = document.getElementById("num2").value;
+  let sum = x+y;
+  document.getElementById('demo2').innerHTML = "The sum of " x " and " y " is " sum";
+}
+</script>
+
+
+<button type="button" onclick="document.getElementById('demo').innerHTML = dayName">
+Click me to display the day of the week.</button>
+
+
+<section>
+<p id="demo"></p>
+
+<input id=num1>
+<input id=num2>
+
+<button onclick="myFunction" >
+Get sum
+</button>
+<p id="demo2"></p>
+</section>
+
+
+</body>
+</html> 
